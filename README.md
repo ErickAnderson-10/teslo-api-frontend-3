@@ -11,7 +11,7 @@ Mi principal enfoque en este proyecto fue la implementacion de la interfaz, nave
 
 **Aplicación desplegada:** https://teslo-api-frontend-3.netlify.app/
 
-> La aplicación está desplegada y funcional. Permite explorar productos, aplicar filtros, consultar detalles, gestionar el carrito y realizar el proceso de autenticación desde el frontend.
+> La aplicación está desplegada y funcional. Algunas imágenes pueden tardar unos segundos en cargar debido al entorno de despliegue, pero se cargan correctamente.
 
 
 ## Capturas del proyecto
