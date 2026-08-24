@@ -7,6 +7,12 @@ El proyecto cuenta con una tienda para clientes y un panel administrativo para g
 Mi principal enfoque en este proyecto fue la implementacion de la interfaz, navegación, autenticación, filtros, paginación, formularios, manejo de estado e integración con la API.
 
 ---
+## 🔗 Demo
+
+**Aplicación desplegada:** https://teslo-api-frontend-3.netlify.app/
+
+> La aplicación está desplegada y funcional. Permite explorar productos, aplicar filtros, consultar detalles, gestionar el carrito y realizar el proceso de autenticación desde el frontend.
+
 
 ## Capturas del proyecto
 
